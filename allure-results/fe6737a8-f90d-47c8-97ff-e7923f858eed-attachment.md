@@ -1,0 +1,79 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - text: 
+        - emphasis [ref=e8]: 
+      - generic [ref=e9]: Kantime Attendeess Invitation for our 5th Annual User Conference
+      - generic [ref=e11]:
+        - paragraph
+        - paragraph [ref=e12]: Greetings,
+        - paragraph [ref=e13]
+        - paragraph [ref=e14]: KanTime invites you to our 5th Annual User Conference, "High Rolling to Success." at the Thompson Dallas Hotel.
+        - paragraph [ref=e15]: We are excited for you to join us September 11-13, 2023, for our 5th Annual User Conference. During this three-day event, we will explore some of the actions of the post-acute care industry, including PDGM, COPs, therapy billing, financial reporting, EVV, Hospice Regulatory Items, and much more. You will also be able to meet and talk with some of our partners as well as hear from some of the industry's most respected experts.
+        - paragraph [ref=e16]: Let us help you increase your point spread in 2023.
+        - paragraph [ref=e17]: Our events will all be Casino themed, so be sure to bring your Black Tie attire.
+        - paragraph [ref=e18]: Register here-https://kantime.com/high-rolling-to-success-2023/
+        - paragraph [ref=e19]: Hotel Link-
+        - paragraph [ref=e20]: https://www.hyatt.com/en-US/group-booking/DFWTH/G-KATI
+        - paragraph [ref=e21]: Thank you, we look forward to seeing you in September.
+        - paragraph [ref=e22]
+        - paragraph [ref=e23]: "Note: From Downtime info"
+        - paragraph
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - img "KanTime Healthcare" [ref=e27]
+        - table [ref=e28]:
+          - rowgroup [ref=e29]:
+            - row [ref=e30]:
+              - cell [ref=e31]
+              - cell [ref=e32]:
+                - textbox "User Name" [active] [ref=e34]
+            - row [ref=e35]:
+              - cell [ref=e36]
+            - row [ref=e37]:
+              - cell [ref=e38]
+            - row [ref=e39]:
+              - cell [ref=e40]
+              - cell [ref=e41]:
+                - textbox "Password" [ref=e43]
+            - row "Forgot Password?" [ref=e44]:
+              - cell "Forgot Password?" [ref=e45]:
+                - generic [ref=e46] [cursor=pointer]: Forgot Password?
+            - row [ref=e47]:
+              - cell [ref=e48]
+        - button "Login" [ref=e49] [cursor=pointer]
+        - generic [ref=e50]: or Login with
+        - table [ref=e51]:
+          - rowgroup [ref=e52]:
+            - row "Google Microsoft Okta" [ref=e53]:
+              - cell "Google" [ref=e54]:
+                - generic "Google" [ref=e55] [cursor=pointer]:
+                  - img [ref=e56]
+              - cell "Microsoft" [ref=e62]:
+                - generic "Microsoft" [ref=e63] [cursor=pointer]:
+                  - img [ref=e64]
+              - cell "Okta" [ref=e71]:
+                - generic "Okta" [ref=e72] [cursor=pointer]:
+                  - img [ref=e73]
+      - generic [ref=e76]:
+        - text: © Copyright 2025 KanTime | All Rights Reserved. |
+        - link "Privacy Policy" [ref=e77] [cursor=pointer]:
+          - /url: https://kantime.com/privacy-policy
+  - iframe [ref=e80]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e5]:
+        - link "Privacy" [ref=f1e6] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en/policies/privacy/
+        - text: "-"
+        - link "Terms" [ref=f1e7] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en/policies/terms/
+      - generic [ref=f1e8]:
+        - generic [ref=f1e9]:
+          - text: protected by
+          - strong [ref=f1e10]: reCAPTCHA
+        - generic [ref=f1e11]: "-"
+```

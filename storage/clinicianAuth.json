@@ -1,0 +1,109 @@
+{
+  "cookies": [
+    {
+      "name": ".AspNetCore.Antiforgery.VyLW6ORzMgk",
+      "value": "CfDJ8NuTmkhXuRhPiciGQTAwFBJD6N89bj7YBmHt8e9n5CxnetwruNzY-Vzk_trBosA-1LgmMAZKPObmE1a1o9AIXOK2JazQXgQcS19opYylhw7HPIesdrjkct65JaDbfPuJ8tVlNRdSEdyNNt8mqxxO59Y",
+      "domain": "working.kantimehealth.net",
+      "path": "/identity/v2",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "Identity.Session.Qa",
+      "value": "CfDJ8NuTmkhXuRhPiciGQTAwFBJF%2FPBrjfxvJ%2Fs9muc%2BMrhQPjWSJY%2B6ylagEg8hUK9t2eA0HcG7y2XyTo4tY8mozeBVjkd6VpxNp7ygi60oL987PJCujLKyHUphOV8xw%2Fh4WC%2FexWUl0jt7lYFHX9ffqUoog5KeNkjGfsrg4Yht1AGF",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "kt_session_id",
+      "value": "a90815e37f7844919a534dd628789b5f",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "no10mwqafmxqpmbj1pppckof",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "access_token",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjQ2NzhGOTY3RUQyQTQwOEYwMzUwNUEwM0M5OUFDRTcyMUE2QTQwMTUiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJ0ZXN0MTIzQGNhbGxvcy5jb20iLCJhbXIiOlsicHdkIl0sImF1ZCI6WyJoaCJdLCJmaXJzdG5hbWUiOiJBbWJlciIsImxhc3RuYW1lIjoiQmxhY2t3ZWxsIiwidWlkIjoiMjcwNzAzIiwicGlkIjoiMjAxIiwiYWNsIjoiMSIsInV0eXBlIjoiYWdlbmN5X2JhY2tvZmZpY2UiLCJpY29kZSI6IldvcmtpbmciLCJuYmYiOjE3NjI0MjkzMTUsImV4cCI6MTc2MjQzMjkxNSwiaXNzIjoiaHR0cHM6Ly93b3JraW5nLmthbnRpbWVoZWFsdGgubmV0L2lkZW50aXR5L3YyIn0.evQ_WQuLGQKfXMOdgvfmv9aV62SBxC2vsZSNLufnPWiPPbE5RdQKMRIO6XTRm3juCvB8_E43nwQCAyyLQ8_DihWv6tGdYEyvZHQLdxR5mrhETppM9XUJoXcF17HqgTcQkWhBtYM8Z96t1NK7A8eX_WyHg1pQ3yfHsvP2K0b61-Lq7Vux_EWzhq79QYWH3Mkow9MNOQnLz5J_4Ev0K5PLDUBS5bTVD8Gl0NR8w_oL07rYdf6Kid-ICWv160b3YglrtKMoegk-aQ5hPWOKIqtS-9kR55c7FyEBZpm7xJo3MJ4A_PKGmxiLJPlGvTU813o4-EmIkfLKORNC_MCTNscsscPxT512Y8vFtnWja_xS8adFnYSrTucUe2vsTBLDnpjErRlTScP7IwcuB0WVB-owGBytFaLYrFsGzcsJH3TF5NH-eBu1WsriYXM99SkSXGahu_trDC8-BpIYeZOudFBWncdkJmlwXpx5nXmnDIfk_0gn401GzK5lMwPUTjoau7iYObvpBAB1pUGlkk7OwTmqi8gc6Oct3NKyhVGzhybGYCxOIN8YgBTerE4kOzwtt1M1svs0rnF-n4OgqKD2mdGDx02wwnNgDjYTgGDOdCwWBLLOaa9RqriSqY9zEfD8waYihk3jAWksnUOrcr81SXGK2HHljhVWvwQMeYnSnqBPIj4",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "refresh_token",
+      "value": "6101ef4cbba52b5cac165f383aac7431996baf305151cdda1dd4da1bfb8b4ee8",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cookie_UserID",
+      "value": "UserID=17970",
+      "domain": "working.kantimehealth.net",
+      "path": "/",
+      "expires": 1770205332.83924,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.2001399655.1762429326",
+      "domain": ".kantimehealth.net",
+      "path": "/",
+      "expires": 1796989326.204347,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_XV3SQ7XSDF",
+      "value": "GS2.1.s1762429326$o1$g0$t1762429326$j60$l0$h0",
+      "domain": ".kantimehealth.net",
+      "path": "/",
+      "expires": 1796989326.21191,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://working.kantimehealth.net",
+      "localStorage": [
+        {
+          "name": "_expiredTime",
+          "value": "1762789327658"
+        },
+        {
+          "name": "_hha",
+          "value": "201"
+        }
+      ]
+    }
+  ]
+}
